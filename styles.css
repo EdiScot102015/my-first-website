@@ -1,19 +1,42 @@
+/* Page layout and font */
+body {
+    background-color: #e0f2fe;
+    color: #1e293b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: #0369a1;
+    margin-top: 0;
+}
+
+/* Remove bullet points and add space between buttons */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 14px;
+}
+
+/* Button styling */
 a {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
+    display: inline-block;
     background-color: #0284c7;
     color: #ffffff;
-    padding: 8px 16px;
+    padding: 10px 18px;
     border-radius: 6px;
     text-decoration: none;
     font-weight: 600;
 }
 
-a img {
-    width: 20px;
-    height: 20px;
-    background-color: #ffffff;
-    padding: 2px;
-    border-radius: 4px;
+a:hover {
+    background-color: #0369a1;
 }
