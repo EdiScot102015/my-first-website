@@ -1,14 +1,22 @@
-/* Page layout and font */
+/* Full-screen background image */
+html {
+    background-image: url("geralt-earth-3537401.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* Semi-transparent white card so text stays easy to read */
 body {
-    background-color: #e0f2fe;
+    background-color: rgba(255, 255, 255, 0.92);
     color: #1e293b;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     max-width: 650px;
     margin: 50px auto;
     padding: 30px;
-    background: #ffffff;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
 h1 {
@@ -16,7 +24,7 @@ h1 {
     margin-top: 0;
 }
 
-/* Remove bullet points and add space between buttons */
+/* Separated button list */
 ul {
     list-style-type: none;
     padding: 0;
@@ -26,7 +34,6 @@ li {
     margin-bottom: 14px;
 }
 
-/* Button styling */
 a {
     display: inline-block;
     background-color: #0284c7;
