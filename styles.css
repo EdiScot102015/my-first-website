@@ -1,35 +1,7 @@
-/* 1. Page Background & Font */
-body {
-    background-color: #e0f2fe;
-    color: #1e293b;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    max-width: 650px;
-    margin: 60px auto;
-    padding: 30px;
-    background: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-}
-
-/* 2. Headings */
-h1 {
-    color: #0369a1;
-    margin-top: 0;
-}
-
-/* 3. Links */
-ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-li {
-    margin-bottom: 10px;
-}
-
 a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     background-color: #0284c7;
     color: #ffffff;
     padding: 8px 16px;
@@ -38,6 +10,10 @@ a {
     font-weight: 600;
 }
 
-a:hover {
-    background-color: #0369a1;
+a img {
+    width: 20px;
+    height: 20px;
+    background-color: #ffffff;
+    padding: 2px;
+    border-radius: 4px;
 }
